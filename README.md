@@ -66,6 +66,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 - [LobeHub](products/lobehub.md) — Chief Agent Operator that organizes agents into 7×24 operations. `hybrid` `source-available`
 - [Metaswarm](products/metaswarm.md) — Multi-agent orchestration framework for Claude Code / Gemini / Codex: 18 agents, parallel review gates, TDD enforcement, spec-driven development. `self-hosted` `open-source`
 - [Multica](products/multica.md) — Task board that treats AI coding agents as first-class members; local daemon, optional self-hosted server, shared Skills library. `hybrid` `source-available · Modified Apache-2.0`
+- [Muxflow](products/muxflow.md) — Remote-first tmux IDE for coding agents: Claude Code, Codex and pi in tmux on local and SSH hosts, with desktop and Android notifications when an agent needs input. `local-first` `open-source`
 - [Octo](products/octo.md) — Open-source AI-native team collaboration platform where humans and OpenClaw-powered agents share channels, threads, and spaces. `self-hosted` `open-source`
 - [Octop](products/octop.md) — Self-hosted multi-user AI assistant where each user runs a switchable team of expert agents across a web dashboard, CLI, and Feishu/WeChat/Telegram IM channels. `self-hosted` `open-source`
 - [Octos](products/octos.md) — Rust-native Agentic OS: single 31MB binary, multi-tenant, 14 channels, zero dependencies. `self-hosted` `open-source`
@@ -160,6 +161,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 | [Mel](products/mel.md) | Closed source | Local-first | Active | Multi-agent AI coding terminal | 📄 |
 | [Metaswarm](products/metaswarm.md) | Open source (MIT) | Self-hosted | Active | Multi-agent orchestration with quality gates | 📄 |
 | [Multica](products/multica.md) | Source available (Modified Apache-2.0) | Hybrid | Active | Project & task management | 📄 |
+| [Muxflow](products/muxflow.md) | Open source (MIT) | Local-first | Active | tmux IDE for coding agents on local and SSH hosts | 📄 |
 | [Niuma AI](products/niuma.md) | Closed source | Local-first | Active | Local productivity & orchestration | 📄 |
 | [Octo](products/octo.md) | Open source (Apache-2.0) | Self-hosted | Active | AI-native team collaboration with OpenClaw agents | 📄 |
 | [Octop](products/octop.md) | Open source (MIT) | Self-hosted | Active (beta) | Self-hosted multi-user expert-agent assistant | 📄 |
