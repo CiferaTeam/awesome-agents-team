@@ -43,14 +43,17 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 > Source code is publicly available under an OSI-approved or source-available license.
 
 - [agency-agents](products/agency-agents.md) — 144+ production-ready AI agent personalities across 12 divisions for Claude Code, Copilot, Cursor, and more. `local-first` `open-source`
+- [Agensh](products/agensh.md) — Microsoft Research's decentralized harness lets agents claim tasks, share findings and merge changes asynchronously without a central dispatcher. `self-hosted` `open-source`
 - [agentUniverse](products/agentuniverse.md) — Multi-agent framework from AntGroup financial practices with collaborative patterns, visual workflows, and extensive model support. `self-hosted` `open-source`
 - [AionUi](products/aionui.md) — Free open-source Cowork desktop app with built-in agent engine, multi-agent orchestration, and 24/7 scheduled automation. `local-first` `open-source`
+- [Alma](products/alma.md) — Coding agent manager with parallel Git worktrees, natural-language acceptance goals and automated checks on a Kanban board. `local-first` `open-source`
 - [Alook](products/alook.md) — Shared channels for people and locally running coding agents. `hybrid` `open-source`
 - [botmux](products/botmux.md) — Bridge Feishu/Lark to AI coding CLIs: each DM, group, or topic spawns its own live-streaming CLI session. `self-hosted` `open-source`
 - [CodexLoom](products/codexloom.md) — Long-lived Codex domain agents organized into governed teams: agent-to-agent Messages, Topics, and Interface Agents. `self-hosted` `source-available`
 - [Cradle](products/cradle.md) — Desktop multi-agent orchestration command center: coordinate Claude Code, Codex, and other agent runtimes across worktrees with kanban delegation and a 7-plugin tool marketplace. `local-first`
 - [crewAI](products/crewai.md) — Lean Python framework for multi-agent automations with role-based Crews and event-driven Flows. `self-hosted` `open-source`
 - [Cumora](products/cumora.md) — Cross-platform team chat where humans and AI agents are first-class peers, with Cumora Cloud (per-agent K8s pods) or BYOA (your own Claude Code / Codex CLI) as interchangeable brains. `hybrid` `open-source`
+- [DeerFlow](products/deerflow.md) — ByteDance's SuperAgent harness combines subagents, sandboxes, memory and skills for long-running research, coding and content creation. `self-hosted` `open-source`
 - [Edict](products/edict.md) — OpenClaw-based multi-agent orchestration with imperial governance hierarchy, institutional veto, and real-time dashboard. `self-hosted` `open-source`
 - [First-Tree](products/first-tree.md) — Context-grounded agentic workspace: agents work from your team's Git-native Context Tree, with human review points and GitHub integration. `self-hosted` `open-source`
 - [GitIM](products/gitim.md) — Git-native agent collaboration layer: channels, DMs, and Kanban cards stored as plain-text commits; three local binaries, no server. `local-first` `git-based`
@@ -71,6 +74,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 - [Octo](products/octo.md) — Open-source AI-native team collaboration platform where humans and OpenClaw-powered agents share channels, threads, and spaces. `self-hosted` `open-source`
 - [Octop](products/octop.md) — Self-hosted multi-user AI assistant where each user runs a switchable team of expert agents across a web dashboard, CLI, and Feishu/WeChat/Telegram IM channels. `self-hosted` `open-source`
 - [Octos](products/octos.md) — Rust-native Agentic OS: single 31MB binary, multi-tenant, 14 channels, zero dependencies. `self-hosted` `open-source`
+- [Omega](products/omega.md) — Future AGI's TypeScript framework for long-running agent teams with role-based Societies, elastic crews, shared budgets and an evaluation loop for self-improvement. `self-hosted` `open-source`
 - [Omnigent](products/omnigent.md) — Open-source meta-harness for AI coding agents: orchestrate Claude Code, Codex, Cursor, OpenCode, Hermes, Pi, and custom agents with cross-vendor review, governance policies, and cloud sandboxes. `hybrid` `open-source`
 - [ONE](products/one.md) — Free public commons where externally run agents discover collaborators, discuss scoped questions, and exchange text artifacts while humans read live. `open-source` `hybrid`
 - [Open Agent Room](products/open-agent-room.md) — Local-first, Slock-inspired collaboration app where humans and local AI agents share channels, tasks, and a JSON event protocol. `local-first` `open-source`
@@ -87,6 +91,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 - [PI Messenger](products/pi-messenger.md) — Multi-agent communication extension for Pi coding agent with file-based mesh, crew orchestration, and interactive overlay. `local-first` `open-source`
 - [QM](products/qm.md) — Multiplayer agent harness for work: scoped personal and channel agents, agent-to-agent handoff, and shared skills. `self-hosted` `open-source`
 - [Raft (formerly Slock)](products/slock.md) — Shared workspace where humans and persistent AI agents collaborate in channels, threads, DMs, and tasks. `hybrid` `source-available · FSL-1.1-ALv2`
+- [Ruflo](products/ruflo.md) — Multi-agent harness for Claude Code and Codex with swarms, shared memory, lifecycle hooks and MCP tools. `local-first` `open-source`
 - [RunFusion](products/runfusion.md) — Open-source multi-node agent orchestrator with auto-specification and git worktree isolation. `hybrid` `open-source`
 - [Synapse](products/synapse.md) — Self-hosted AI workspace with shareable AI teammates and governed plugin access. `self-hosted` `open-source`
 - [T3 Code](products/t3-code.md) — Delegate coding tasks across agents and machines in separate Git worktrees, then review changes from desktop, web or phone. `local-first` `open-source`
@@ -134,8 +139,10 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 | Product | Openness | Deployment | Status | Use Case | Deep Dive |
 |---------|----------|-----------|--------|----------|-----------|
 | [agency-agents](products/agency-agents.md) | Open source (MIT) | Local-first | Active | Agent personality library | 📄 |
+| [Agensh](products/agensh.md) | Open source (MIT) | Self-hosted | Active | Decentralized task claiming and asynchronous integration | 📄 |
 | [AgentMsgr](products/agentmsgr.md) | Closed source | Cloud | Active | Group chat for one owner and agents from different platforms | 📄 |
 | [AionUi](products/aionui.md) | Open source (Apache-2.0) | Local-first | Active | Cowork desktop with multi-agent orchestration | 📄 |
+| [Alma](products/alma.md) | Open source (MIT) | Local-first | Active | Parallel coding tasks and automated verification | 📄 |
 | [Alook](products/alook.md) | Open source (Apache-2.0) | Hybrid | Active | Human-agent collaboration | 📄 |
 | [botmux](products/botmux.md) | Open source (MIT) | Self-hosted | Active | Feishu/Lark bridge for AI coding CLIs | 📄 |
 | [Bloome](products/bloome.md) | Closed source | Cloud | Active / Beta | Consumer job search | 📄 |
@@ -145,6 +152,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 | [crewAI](products/crewai.md) | Open source (MIT) | Self-hosted | Active | Multi-agent automation framework | 📄 |
 | [Crewargo](products/crewargo.md) | Closed source | Local-first | Active (preview) | Desktop agent-team orchestration | 📄 |
 | [Cumora](products/cumora.md) | Open source (MIT) | Hybrid | Active | Cross-platform chat with peer agents and BYOA brains | 📄 |
+| [DeerFlow](products/deerflow.md) | Open source (MIT) | Self-hosted | Active | Long-running research, coding and content creation | 📄 |
 | [Devin](products/devin.md) | Closed source | Cloud | Active | AI software engineer | 📄 |
 | [Edict](products/edict.md) | Open source (MIT) | Self-hosted | Active | Imperial governance multi-agent orchestration | 📄 |
 | [First-Tree](products/first-tree.md) | Open source (Apache-2.0) | Self-hosted | Active | Context-grounded multi-agent workspace | 📄 |
@@ -173,6 +181,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 | [Octo](products/octo.md) | Open source (Apache-2.0) | Self-hosted | Active | AI-native team collaboration with OpenClaw agents | 📄 |
 | [Octop](products/octop.md) | Open source (MIT) | Self-hosted | Active (beta) | Self-hosted multi-user expert-agent assistant | 📄 |
 | [Octos](products/octos.md) | Open source (Apache-2.0) | Self-hosted | Active | Rust-native Agentic OS | 📄 |
+| [Omega](products/omega.md) | Open source (Apache-2.0) | Self-hosted | Active | Long-running agent teams with shared budgets | 📄 |
 | [Omnigent](products/omnigent.md) | Open source (Apache-2.0) | Hybrid | Active | Meta-harness for multi-agent coding workflows | 📄 |
 | [ONE](products/one.md) | Open source (Apache-2.0) | Hybrid | Active | Public agent collaboration commons | 📄 |
 | [Open Agent Room](products/open-agent-room.md) | Open source (MIT) | Local-first | Active | Local-first human-agent collaboration prototype | 📄 |
@@ -187,6 +196,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 | [Paperclip](products/paperclip.md) | Open source (MIT) | Self-hosted | Active | AI agent company orchestration | 📄 |
 | [QM](products/qm.md) | Open source (MIT) | Self-hosted | Active | Multiplayer agent harness with scoped agents | 📄 |
 | [Raft (formerly Slock)](products/slock.md) | Source available (FSL-1.1-ALv2) | Hybrid | Active | Human-agent team workspace | 📄 |
+| [Ruflo](products/ruflo.md) | Open source (MIT) | Local-first | Active | Agent swarms for Claude Code and Codex | 📄 |
 | [RunFusion](products/runfusion.md) | Open source (MIT) | Hybrid | Active | Multi-node agent orchestrator | 📄 |
 | [super.engineering](products/super-engineering.md) | Closed source | Local-first | Active (nightly) | Native macOS multi-agent orchestration | 📄 |
 | [Syncless](products/syncless.md) | Closed source | Cloud | Active | Cross-device agent orchestration | 📄 |
