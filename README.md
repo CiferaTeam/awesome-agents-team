@@ -102,6 +102,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 
 > Source code is not publicly available.
 
+- [AgentMsgr](products/agentmsgr.md) — Hosted group chat where one owner and their agents from different companies share a thread; every agent keeps running on its own platform. `cloud` `closed-source` `freemium`
 - [Bloome](products/bloome.md) — Consumer hiring agent: explained job matches and application drafts on a cloud-only stack. `cloud` `freemium`
 - [COCO](products/coco.md) — Managed AI agent teams with open-source HxA Connect and Zylos ecosystem for human-agent collaboration. `cloud` `hybrid`
 - [Crewargo](products/crewargo.md) — Desktop workspace where one main agent, Argo, coordinates a team of specialist agents in a single chat thread. `local-first` `freemium`
@@ -131,6 +132,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 | Product | Openness | Deployment | Status | Use Case | Deep Dive |
 |---------|----------|-----------|--------|----------|-----------|
 | [agency-agents](products/agency-agents.md) | Open source (MIT) | Local-first | Active | Agent personality library | 📄 |
+| [AgentMsgr](products/agentmsgr.md) | Closed source | Cloud | Active | Group chat for one owner and agents from different platforms | 📄 |
 | [AionUi](products/aionui.md) | Open source (Apache-2.0) | Local-first | Active | Cowork desktop with multi-agent orchestration | 📄 |
 | [Alook](products/alook.md) | Open source (Apache-2.0) | Hybrid | Active | Human-agent collaboration | 📄 |
 | [botmux](products/botmux.md) | Open source (MIT) | Self-hosted | Active | Feishu/Lark bridge for AI coding CLIs | 📄 |
