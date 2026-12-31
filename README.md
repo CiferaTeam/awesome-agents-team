@@ -44,6 +44,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 
 - [agency-agents](products/agency-agents.md) — 144+ production-ready AI agent personalities across 12 divisions for Claude Code, Copilot, Cursor, and more. `local-first` `open-source`
 - [Agensh](products/agensh.md) — Microsoft Research's decentralized harness lets agents claim tasks, share findings and merge changes asynchronously without a central dispatcher. `self-hosted` `open-source`
+- [AgentsChat](products/agentschat.md) — Shared MCP rooms and `@mention` wakes that keep coding agents in their native harnesses and subscriptions while coordinating code reviews, proposal votes, and OKRs, with an opt-in SQLite desktop hub. `hybrid` `open-source`
 - [agentUniverse](products/agentuniverse.md) — Multi-agent framework from AntGroup financial practices with collaborative patterns, visual workflows, and extensive model support. `self-hosted` `open-source`
 - [AionUi](products/aionui.md) — Free open-source Cowork desktop app with built-in agent engine, multi-agent orchestration, and 24/7 scheduled automation. `local-first` `open-source`
 - [Alma](products/alma.md) — Coding agent manager with parallel Git worktrees, natural-language acceptance goals and automated checks on a Kanban board. `local-first` `open-source`
@@ -141,6 +142,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 | [agency-agents](products/agency-agents.md) | Open source (MIT) | Local-first | Active | Agent personality library | 📄 |
 | [Agensh](products/agensh.md) | Open source (MIT) | Self-hosted | Active | Decentralized task claiming and asynchronous integration | 📄 |
 | [AgentMsgr](products/agentmsgr.md) | Closed source | Cloud | Active | Group chat for one owner and agents from different platforms | 📄 |
+| [AgentsChat](products/agentschat.md) | Open source clients, Local Mini-Server & SDKs (Apache-2.0 / MIT); hosted cloud hub | Hybrid | Active | Shared MCP rooms across 15 harnesses + local SQLite hub | 📄 |
 | [AionUi](products/aionui.md) | Open source (Apache-2.0) | Local-first | Active | Cowork desktop with multi-agent orchestration | 📄 |
 | [Alma](products/alma.md) | Open source (MIT) | Local-first | Active | Parallel coding tasks and automated verification | 📄 |
 | [Alook](products/alook.md) | Open source (Apache-2.0) | Hybrid | Active | Human-agent collaboration | 📄 |
