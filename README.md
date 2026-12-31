@@ -89,6 +89,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 - [Raft (formerly Slock)](products/slock.md) — Shared workspace where humans and persistent AI agents collaborate in channels, threads, DMs, and tasks. `hybrid` `source-available · FSL-1.1-ALv2`
 - [RunFusion](products/runfusion.md) — Open-source multi-node agent orchestrator with auto-specification and git worktree isolation. `hybrid` `open-source`
 - [Synapse](products/synapse.md) — Self-hosted AI workspace with shareable AI teammates and governed plugin access. `self-hosted` `open-source`
+- [T3 Code](products/t3-code.md) — Delegate coding tasks across agents and machines in separate Git worktrees, then review changes from desktop, web or phone. `local-first` `open-source`
 - **[Tale](https://tale.dev)** — Project workspace for teams and AI agents with persistent sandboxes and task-result review. `self-hosted` `open-source`
   > Reusable project agents with explicit equipment and reviewable deliverables. [📄 Deep dive](products/tale.md)
 - [TheoremOS](products/theoremos.md) — Browser workbench and CLI where researchers guide AI agents through proof plans and verify results in Lean 4 + Mathlib (`WestlakeNLP`). `cloud` `self-hosted` `open-source`
@@ -113,6 +114,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 - [Magestic AI](products/magestic-ai.md) — Managed custom AI employees built, hosted, and tuned for specific operational roles. `cloud`
 - [Mel](products/mel.md) — Multi-agent, multi-model AI terminal for coding: lead + worker agents in real panes, configurable approvals, BYOK. `local-first` `closed-source` `freemium`
 - [MiniMax Agent](products/minimax-agent.md) — AI-native workspace with desktop cowork, expert agents, and autonomous computer use for building apps and automating workflows. `hybrid` `freemium`
+- [Mira](products/mira.md) — Shared workspace where teams connect parallel Claude Code, Codex and other agent sessions on their own computer or a cloud host. `hybrid` `closed-source` `freemium`
 - [Moxt](products/moxt.md) — Agent-native workspace with persistent personal AI assistants, shared AI teammates, and Slack/Feishu integration. `cloud` `freemium`
 - [Niuma AI](products/niuma.md) — Local-first AI workstation: documents, task orchestration, and multi-model runs with data on-device by default. `local-first`
 - [super.engineering](products/super-engineering.md) — Native macOS control plane for parallel coding agents and cross-provider team orchestration. `local-first` `closed-source`
@@ -164,6 +166,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 | [Magestic AI](products/magestic-ai.md) | Closed source | Cloud | Active | Managed AI employees | 📄 |
 | [Mel](products/mel.md) | Closed source | Local-first | Active | Multi-agent AI coding terminal | 📄 |
 | [Metaswarm](products/metaswarm.md) | Open source (MIT) | Self-hosted | Active | Multi-agent orchestration with quality gates | 📄 |
+| [Mira](products/mira.md) | Closed source | Hybrid | Active | Shared coding sessions and cross-agent review | 📄 |
 | [Multica](products/multica.md) | Source available (Modified Apache-2.0) | Hybrid | Active | Project & task management | 📄 |
 | [Muxflow](products/muxflow.md) | Open source (MIT) | Local-first | Active | tmux IDE for coding agents on local and SSH hosts | 📄 |
 | [Niuma AI](products/niuma.md) | Closed source | Local-first | Active | Local productivity & orchestration | 📄 |
@@ -188,6 +191,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 | [super.engineering](products/super-engineering.md) | Closed source | Local-first | Active (nightly) | Native macOS multi-agent orchestration | 📄 |
 | [Syncless](products/syncless.md) | Closed source | Cloud | Active | Cross-device agent orchestration | 📄 |
 | [Synapse](products/synapse.md) | Open source (Apache-2.0) | Self-hosted | Active | Self-hosted AI workspace | 📄 |
+| [T3 Code](products/t3-code.md) | Open source (MIT) | Local-first | Active | Coding agent delegation across worktrees and machines | 📄 |
 | [Tale](products/tale.md) | Open source (MIT) | Self-hosted or Cloud | Active | Project tasks, sandboxed agents, and deliverable review | 📄 |
 | [Tanka](products/tanka.md) | Closed source | Cloud | Active | AI collaboration with long-term memory | 📄 |
 | [TheoremOS](products/theoremos.md) | Open source (AGPL-3.0-only) | Cloud / Self-hosted | Active (research preview) | Collaborative formal mathematics in Lean 4 | 📄 |
