@@ -122,6 +122,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 - [Mira](products/mira.md) — Shared workspace where teams connect parallel Claude Code, Codex and other agent sessions on their own computer or a cloud host. `hybrid` `closed-source` `freemium`
 - [Moxt](products/moxt.md) — Agent-native workspace with persistent personal AI assistants, shared AI teammates, and Slack/Feishu integration. `cloud` `freemium`
 - [Niuma AI](products/niuma.md) — Local-first AI workstation: documents, task orchestration, and multi-model runs with data on-device by default. `local-first`
+- [Octuo](products/octuo.md) — Coordinator and unified entry point for heavy agent users to run the agents they already use (Claude Code, Codex, Antigravity, OpenCode, MCP tools, browser/files), especially good at long tasks, with Canvas, a visible/editable memory graph, and an encrypted Secrets Vault the model never sees. `hybrid` `closed-source`
 - [super.engineering](products/super-engineering.md) — Native macOS control plane for parallel coding agents and cross-provider team orchestration. `local-first` `closed-source`
 - [Syncless](products/syncless.md) — Cross-device agent orchestration: `@` any browser, MacBook, server, or teammate and let the agent carry context across boundaries. `cloud`
 - [Tanka](products/tanka.md) — AI-powered collaboration platform with persistent long-term memory across connected communication tools. `cloud`
@@ -181,6 +182,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 | [Octo](products/octo.md) | Open source (Apache-2.0) | Self-hosted | Active | AI-native team collaboration with OpenClaw agents | 📄 |
 | [Octop](products/octop.md) | Open source (MIT) | Self-hosted | Active (beta) | Self-hosted multi-user expert-agent assistant | 📄 |
 | [Octos](products/octos.md) | Open source (Apache-2.0) | Self-hosted | Active | Rust-native Agentic OS | 📄 |
+| [Octuo](products/octuo.md) | Closed source | Hybrid | Active | Coordinator for agents you already use; long tasks, Canvas, memory graph, Secrets Vault | 📄 |
 | [Omega](products/omega.md) | Open source (Apache-2.0) | Self-hosted | Active | Long-running agent teams with shared budgets | 📄 |
 | [Omnigent](products/omnigent.md) | Open source (Apache-2.0) | Hybrid | Active | Meta-harness for multi-agent coding workflows | 📄 |
 | [ONE](products/one.md) | Open source (Apache-2.0) | Hybrid | Active | Public agent collaboration commons | 📄 |
